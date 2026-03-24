@@ -1,0 +1,28 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Editors/IDE
+.vscode/
+
+# Generated XML outputs from this project
+*_diva.xml
+dissertations_diva.xml
+
+# PDFs
+*.pdf
+
+# Temporary folders
+tmp/
+temp/
+.tmp/
+.temp/
+*/tmp/
+*/temp/
